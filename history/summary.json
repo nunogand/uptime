@@ -11,10 +11,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "98.61%",
     "time": 563,
-    "timeDay": 443,
-    "timeWeek": 619,
-    "timeMonth": 513,
-    "timeYear": 577,
+    "timeDay": 535,
+    "timeWeek": 592,
+    "timeMonth": 512,
+    "timeYear": 579,
     "dailyMinutesDown": {
       "2026-02-03": 55,
       "2026-02-04": 20,
@@ -88,16 +88,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.usftempodecuidar.pt.ico",
     "slug": "usf-tempo-de-cuidar",
     "status": "up",
-    "uptime": "99.39%",
+    "uptime": "99.40%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "97.53%",
-    "time": 1675,
-    "timeDay": 1812,
-    "timeWeek": 2350,
-    "timeMonth": 2401,
-    "timeYear": 1739,
+    "time": 1677,
+    "timeDay": 3182,
+    "timeWeek": 2546,
+    "timeMonth": 2425,
+    "timeYear": 1747,
     "dailyMinutesDown": {
       "2026-04-11": 18,
       "2026-04-12": 327,
@@ -174,7 +174,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-25": 257,
+      "2026-12-26": 255,
+      "2026-12-25": 1440,
       "2026-12-24": 1440,
       "2026-12-23": 1440,
       "2026-12-22": 1440,
@@ -537,8 +538,7 @@
       "2025-12-30": 1440,
       "2025-12-29": 1440,
       "2025-12-28": 1440,
-      "2025-12-27": 1440,
-      "2025-12-26": 1440
+      "2025-12-27": 1440
     }
   }
 ]
